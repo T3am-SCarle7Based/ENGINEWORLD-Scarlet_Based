@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #c8f0c2, #000000);
+  text-align: center;
+}
+
+header {
+  padding: 1rem;
+  background: #2d2d2d;
+  color: rgb(0, 0, 0);
+}
+
+.game-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background: #a5cfa7;
+  border-top: 5px solid #2d2d2d;
+  overflow: hidden;
+}
+
+#road {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: #333;
+  border-top: 5px dashed #fff;
+}
+
+#jeep {
+  position: absolute;
+  bottom: 40px; /* sits on the road */
+  left: 50px;
+  width: 64px;
+  height: 64px;
+  background: url('drivinginmy.png') no-repeat center/cover;
+}
+
+#deer {
+  position: absolute;
+  bottom: 40px;
+  right: -60px;
+  width: 64px;
+  height: 64px;
+  background: url('deer1.png') no-repeat center/cover;
+  animation: moveDeer 2s linear infinite;
+}
+
+@keyframes moveDeer {
+  0% { right: -60px; }
+  100% { right: 100%; }
+}
+
+.jump {
+  animation: jump 0.6s ease-out;
+}
+
+@keyframes jump {
+  0% { bottom: 40px; }
+  40% { bottom: 140px; }
+  60% { bottom: 140px; }
+  100% { bottom: 40px; }
+}
+
+#score {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+/* Game Over screen */
+#game-over {
+  background: rgba(0,0,0,0.8);
+  color: white;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#game-over.hidden {
+  display: none;
+}
+
+#game-over button {
+  padding: 10px 20px;
+  background: #ff239c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 15px;
+}

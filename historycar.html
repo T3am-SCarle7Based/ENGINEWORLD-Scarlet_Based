@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="img.E!FAVICON.png">
+  <meta charset="UTF-8" />
+  <title>ENGINEWORLD | History of Cars</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <link rel="stylesheet" href="historycar.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">ENGINEWORLD</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>History of Cars</h1>
+    <p>From steam-powered beginnings to autonomous intelligence.</p>
+  </section>
+
+  <!-- FILTERS -->
+  <section class="controls">
+    <div class="search">
+      <label for="searchInput">Search topics or tags</label>
+      <input id="searchInput" type="text" placeholder="e.g. electric, safety, Ford, Toyota..." />
+    </div>
+
+    <div class="range">
+      <label for="yearRange">Filter by year: <span id="yearMin">1880</span>–<span id="yearMax">2025</span></label>
+      <input id="yearRangeMin" type="range" min="1880" max="2025" value="1880" />
+      <input id="yearRangeMax" type="range" min="1880" max="2025" value="2025" />
+    </div>
+
+    <button id="resetBtn" class="btn">Reset Filters</button>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline" id="timeline">
+    <!-- Item -->
+    <article class="event" data-year="1886" data-tags="benz, germany, patent, first car, internal combustion">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1886 — Benz Patent-Motorwagen</h3>
+          <span class="tags">#Benz #Patent #FirstCar</span>
+        </header>
+        <p class="summary">Widely regarded as the first true automobile powered by an internal combustion engine.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Carl Benz’s three-wheeled Motorwagen set the blueprint for modern cars. In 1888, Bertha Benz proved its practicality with a famous long-distance drive.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="1908" data-tags="ford, model t, assembly line, affordability, usa">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1908 — Ford Model T</h3>
+          <span class="tags">#Ford #ModelT #MassProduction</span>
+        </header>
+        <p class="summary">The Model T put the world on wheels with standardized, affordable production.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Henry Ford’s moving assembly line (1913) slashed build times and costs, making cars accessible to the middle class.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="1934" data-tags="aerodynamics, citroën, monocoque, innovation, europe">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1934 — Citroën Traction Avant</h3>
+          <span class="tags">#FWD #Monocoque #Innovation</span>
+        </header>
+        <p class="summary">Early mass-produced front-wheel-drive with a unitary body—lighter, safer, and better handling.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>The Traction Avant popularized engineering that became standard decades later.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="1959" data-tags="safety, seatbelts, volvo, three-point, innovation">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1959 — Three-Point Seatbelt</h3>
+          <span class="tags">#Safety #Volvo #Seatbelt</span>
+        </header>
+        <p class="summary">Volvo’s Nils Bohlin introduced the three-point belt, freely licensed to save lives.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>A landmark safety innovation that drastically reduced fatalities and injuries worldwide.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="1973" data-tags="oil crisis, efficiency, compact cars, emissions">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1973 — Oil Crisis & Efficiency Push</h3>
+          <span class="tags">#Efficiency #Emissions #CompactCars</span>
+        </header>
+        <p class="summary">Fuel shortages triggered waves of efficiency, emissions standards, and smaller cars.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Catalytic converters, fuel injection, and engine downsizing accelerated through the 70s–80s.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="1997" data-tags="hybrid, prius, toyota, electrification">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>1997 — Toyota Prius (Hybrid)</h3>
+          <span class="tags">#Hybrid #Prius #Electrification</span>
+        </header>
+        <p class="summary">The Prius brought hybrid drivetrains to the mass market, kickstarting modern electrification.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Hybrids blend combustion and electric power for efficiency, paving the road to EVs.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="2012" data-tags="ev, model s, tesla, long range, software">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>2012 — Long-Range EVs</h3>
+          <span class="tags">#EV #Range #Software</span>
+        </header>
+        <p class="summary">Long-range electric cars proved EVs could be fast, practical, and upgradeable via software.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Battery tech, fast charging, and over-the-air updates reshaped expectations.</p>
+        </details>
+      </div>
+    </article>
+
+    <article class="event" data-year="2020" data-tags="adas, autonomy, sensors, ai, safety">
+      <div class="dot"></div>
+      <div class="content">
+        <header>
+          <h3>2020s — ADAS & Autonomy</h3>
+          <span class="tags">#Autonomy #ADAS #AI</span>
+        </header>
+        <p class="summary">Driver-assist tech like lane-keeping and adaptive cruise mainstreamed automated driving.</p>
+        <details>
+          <summary>Read more</summary>
+          <p>Multi-sensor fusion (cameras, radar, lidar) + AI software enable safer, smarter mobility.</p>
+        </details>
+      </div>
+    </article>
+  </section>
+
+  <!-- FACTS STRIP -->
+  <section class="facts">
+    <button id="factBtn" class="btn">🎲 Random Fun Fact</button>
+    <p id="factText">Click for a random car fact!</p>
+  </section>
+
+   <!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- Logo / Brand -->
+    <div class="footer-brand">
+      <h2>ENGINEWORLD | Scarlet_Based</h2>
+      <p>Digitalization beyond boundaries</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="game.html">Games</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+
+   <div class="footer-contact">
+  <h3>Contact</h3>
+  <p>Email: <a href="mailto:engineworld@gmail.com">engineworld@gmail.com</a></p>
+  <p>Follow us:</p>
+  <div class="social-icons">
+    <a href="https://www.youtube.com/" target="_blank" class="youtube"><i class="fab fa-youtube"></i></a>
+    <a href="https://discord.com/" target="_blank" class="discord"><i class="fab fa-discord"></i></a>
+    <a href="https://telegram.org/" target="_blank" class="telegram"><i class="fab fa-telegram"></i></a>
+  </div>
+</div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ENGINEWORLD | All rights reserved</p>
+  </div>
+</footer>
+
+  <script src="historycar.js"></script>
+</body>
+</html>

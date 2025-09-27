@@ -1,0 +1,138 @@
+<!-- shop.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/png" href="img.E!FAVICON.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGINEWORLD - Shop</title>
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">ENGINEWORLD</div>
+        <nav>
+            <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="learn.html" class="active">Learn</a></li>
+          <li><a href="explore.html">Explore</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="game.html">Games</a></li>
+          <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" id="cartIcon">
+            🛒 <span class="cart-count">0</span>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <h1>Find Your Dream Car</h1>
+            <p>Discover the perfect vehicle from our premium collection</p>
+            <button class="cta-button">Explore Inventory</button>
+        </section>
+
+        <section class="filters">
+            <h2>Filter Cars</h2>
+            <div class="filter-options">
+                <select id="brandFilter">
+                    <option value="all">All Brands</option>
+                    <option value="audi">Audi</option>
+                    <option value="bmw">BMW</option>
+                    <option value="mercedes">Mercedes</option>
+                    <option value="tesla">Tesla</option>
+                </select>
+                
+                <select id="typeFilter">
+                    <option value="all">All Types</option>
+                    <option value="suv">SUV</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="sports">Sports</option>
+                    <option value="electric">Electric</option>
+                </select>
+                
+                <select id="priceFilter">
+                    <option value="all">Any Price</option>
+                    <option value="0-30000">Under $30,000</option>
+                    <option value="30000-60000">$30,000 - $60,000</option>
+                    <option value="60000-100000">$60,000 - $100,000</option>
+                    <option value="100000+">Over $100,000</option>
+                </select>
+                
+                <button id="resetFilters">Reset Filters</button>
+            </div>
+        </section>
+
+        <section class="car-listings">
+            <h2>Available Cars</h2>
+            <div class="cars-container" id="carsContainer">
+                <!-- Cars will be dynamically added here -->
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here -->
+        </div>
+        <div class="cart-total">
+            Total: $<span id="cartTotal">0</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- Logo / Brand -->
+    <div class="footer-brand">
+      <h2>ENGINEWORLD | Team Scarlet_Based</h2>
+      <p>Digitalization beyond boundaries</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="game.html">Games</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:engineworld@gmail.com">engineworld@gmail.com</a></p>
+      <p>Follow us:</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-discord"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ENGINEWORLD | All rights reserved</p>
+  </div>
+</footer>
+
+    <script src="shop.js"></script>
+</body>
+</html>

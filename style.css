@@ -1,0 +1,324 @@
+/* ========== GENERAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0e0e0e;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* Slider container */
+.slider {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+
+/* Slides wrapper */
+.slides {
+  width: 500%;
+  height: 100%;
+  display: flex;
+}
+
+.slides input {
+  display: none;
+}
+
+/* Individual slide */
+.slide {
+  width: 20%;
+  transition: 2s;
+}
+
+.slide img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Manual navigation */
+.navigation-manual {
+  position: absolute;
+  width: 100%;
+  margin-top: -40px;
+  display: flex;
+  justify-content: center;
+}
+
+.manual-btn {
+  border: 2px solid white;
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.4s;
+  margin: 0 10px;
+}
+
+.manual-btn:hover {
+  background: white;
+}
+
+/* Automatic navigation (highlight) */
+.navigation-auto {
+  position: absolute;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  margin-top: 460px;
+}
+
+.navigation-auto div {
+  border: 2px solid white;
+  padding: 5px;
+  border-radius: 50%;
+  transition: 0.4s;
+  margin: 0 10px;
+}
+
+#radio1:checked~.first {
+  margin-left: 0;
+}
+
+#radio2:checked~.first {
+  margin-left: -20%;
+}
+
+#radio3:checked~.first {
+  margin-left: -40%;
+}
+
+/* Custom scrollbar for Webkit browsers */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9524ff;
+  border-radius: 5px;
+}
+
+/* For Firefox */
+body {
+  scrollbar-width: thin;
+  scrollbar-color: #9524ff #1a1a1a;
+}
+
+/* ========== HEADER ========== */
+header {
+  background-color: #111;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e547fa;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ff1965;
+  text-transform: uppercase;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #9524ff;
+}
+
+/* ========== HERO SECTION ========== */
+/* ========== HERO SECTION ========== */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  /* Combine image + gradient overlay */
+  background:
+    linear-gradient(to right, rgba(14, 14, 14, 0.8), rgba(245, 245, 245, 0)),
+    url('litahhcity.jpg') center/cover no-repeat;
+  /* Adjust opacity in gradient (0.8 = 80% dark overlay) */
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #ff489d;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  /* Better readability */
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: #ffffff;
+  /* Brighter text for contrast */
+  margin-bottom: 30px;
+}
+
+.hero a {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #9524ff;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.hero a:hover {
+  background-color: #ff2424;
+}
+
+
+/* ========== FEATURES SECTION ========== */
+/* About Web Section */
+.about-web {
+  background: #1a1a1a; /* dark industrial feel */
+  color: #eee;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.about-web::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('metal-texture.jpg') center/cover no-repeat; /* industrial texture */
+  opacity: 0.1; /* subtle overlay */
+}
+
+.about-content {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  z-index: 2;
+}
+
+.about-web h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #eb234e;
+  text-transform: uppercase;
+}
+
+.about-web p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* ========== FOOTER ========== */
+/* Footer */
+.site-footer {
+  background: #111 url('metal-texture.jpg') center/cover no-repeat;
+  color: #ddd;
+  padding: 40px 20px 20px;
+  position: relative;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.footer-brand h2 {
+  color: #ff0990;
+  font-size: 1.8rem;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #ff0000;
+  margin-bottom: 15px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #ff2eb9;
+}
+
+.footer-contact a {
+  color: #ff1c73;
+  text-decoration: none;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #aaa; /* default gray */
+  font-size: 28px;
+  transition: 0.3s ease-in-out;
+}
+
+/* YouTube - red glow */
+.social-icons a.youtube:hover {
+  color: #ff0000;
+  text-shadow: 0 0 8px #ff0000, 0 0 16px #ff0000;
+  transform: scale(1.2);
+}
+
+/* Discord - blurple glow */
+.social-icons a.discord:hover {
+  color: #5865F2;
+  text-shadow: 0 0 8px #5865F2, 0 0 16px #5865F2;
+  transform: scale(1.2);
+}
+
+/* Telegram - sky-blue glow */
+.social-icons a.telegram:hover {
+  color: #0088cc;
+  text-shadow: 0 0 8px #0088cc, 0 0 16px #0088cc;
+  transform: scale(1.2);
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+
